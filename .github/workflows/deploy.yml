@@ -31,7 +31,7 @@ jobs:
       - run: npm run build
 
       # SPA fallback: GitHub Pages returns 404.html for unknown paths, so a
-      # direct hit or refresh on /web-portfolio/projects still loads the app.
+      # direct hit or refresh on /projects still loads the app.
       - name: Add SPA 404 fallback
         run: cp dist/index.html dist/404.html
 

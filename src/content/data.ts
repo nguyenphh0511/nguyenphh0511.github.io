@@ -8,13 +8,13 @@ export const site = {
   /** Part of the headline shown "redacted" before it is revealed. */
   headlineMark: "offensive security",
   summary:
-    "I learn by doing: Hack The Box and TryHackMe labs, a full Pro Lab, CTF competitions with team FPT DarkHotel, and a black-box assessment of a live website. Looking for a Red Team or penetration testing internship in Ho Chi Minh City.",
+    "I learn by doing: Hack The Box and TryHackMe labs, a full Pro Lab, CTF competitions with team FPT DarkHotel, and a black-box assessment of a live website. Open to Red Team and penetration testing roles in Ho Chi Minh City.",
   contactNote: "Email is the fastest way to reach me.",
   motto: "Secure code, secure future, happy life.",
   email: "phamhoanghainguyen12a12dt@gmail.com",
-  github: "https://github.com/Mfree-Ioah67",
+  github: "https://github.com/nguyenphh0511",
   linkedin: "https://www.linkedin.com/in/ph%E1%BA%A1m-ho%C3%A0ng-h%E1%BA%A3i-nguy%C3%AAn-5bba9532a",
-  source: "https://github.com/Mfree-Ioah67/web-portfolio",
+  source: "https://github.com/nguyenphh0511/nguyenphh0511.github.io",
 };
 
 export interface Page {
@@ -57,12 +57,12 @@ export const about = {
     "Most of what I know comes from hands-on work rather than coursework: Hack The Box and TryHackMe labs, a full Pro Lab, CTF competitions and a black-box assessment of a live website. I write a report for every lab I finish.",
   ],
   // Keep this line current; a stale "now" is worse than none.
-  now: "Pointer Overflow CTF 2026 is still running (34 solved so far). NSUCRYPTO 2026 results are due 26 Nov. Applying for Red Team internships for 2027.",
+  now: "Co-author of a prompt-injection defense paper for LLM agents, accepted at SCI-2027 (Springer LNNS). Open to Red Team and penetration testing roles.",
   facts: [
     {
       label: "Education",
       value:
-        "BSc Information Assurance, FPT University — GPA 3.2/4.0, expected May 2027. Honorable Student for four semesters (2024–2026).",
+        "BSc Information Assurance, FPT University — GPA 3.2/4.0, expected May 2027. Honorable Student for five semesters (2024–2026).",
     },
     {
       label: "Experience",
@@ -169,7 +169,7 @@ export const projects: Project[] = [
     description:
       "Black-box assessment of a live e-commerce website following the OWASP Top 10. Reported 5 findings: DOM-based XSS and PII disclosure (High); insecure cookie flags, robots.txt endpoint disclosure and third-party script risk (Medium/Low).",
     tech: ["Nmap", "Gobuster", "Burp Suite", "OWASP ZAP"],
-    links: [{ label: "Repository", url: "https://github.com/Mfree-Ioah67/ethical-hacking-hod402" }],
+    links: [{ label: "Repository", url: "https://github.com/nguyenphh0511/ethical-hacking-hod402" }],
   },
   {
     title: "Web security labs",
@@ -178,7 +178,7 @@ export const projects: Project[] = [
     description:
       "PortSwigger Web Security Academy labs on SQL injection, XSS, IDOR, OAuth 2.0 and OS command injection, plus a machine-learning XSS detector served through a Flask API.",
     tech: ["Burp Suite", "Python", "scikit-learn", "Flask"],
-    links: [{ label: "Repository", url: "https://github.com/Mfree-Ioah67/web-security-portswigger" }],
+    links: [{ label: "Repository", url: "https://github.com/nguyenphh0511/web-security-portswigger" }],
   },
   {
     title: "Blood Donation Support System on AWS",
@@ -188,8 +188,8 @@ export const projects: Project[] = [
       "3-tier web application deployed on S3/CloudFront, EC2, RDS and Cognito, with CI/CD through GitLab, AWS CodePipeline and CodeBuild.",
     tech: ["AWS", "GitLab CI/CD", "CodePipeline", "CodeBuild"],
     links: [
-      { label: "Report site", url: "https://mfree-ioah67.github.io/learning--aws--fcj2025/" },
-      { label: "Repository", url: "https://github.com/Mfree-Ioah67/learning--aws--fcj2025" },
+      { label: "Report site", url: "https://nguyenphh0511.github.io/learning--aws--fcj2025/" },
+      { label: "Repository", url: "https://github.com/nguyenphh0511/learning--aws--fcj2025" },
     ],
   },
 ];

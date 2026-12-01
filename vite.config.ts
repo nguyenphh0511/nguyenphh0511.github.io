@@ -2,10 +2,10 @@ import { fileURLToPath, URL } from "node:url";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// GitHub Pages serves this project at https://<user>.github.io/web-portfolio/,
-// so production assets must be prefixed with that path. Dev stays at "/".
-export default defineConfig(({ command }) => ({
-  base: command === "build" ? "/web-portfolio/" : "/",
+// The repo is named <user>.github.io, so GitHub Pages serves it at the site
+// root (https://nguyenphh0511.github.io/) and assets need no path prefix.
+export default defineConfig(() => ({
+  base: "/",
   plugins: [react()],
   define: {
     // Shown in the footer as "Updated YYYY-MM-DD"; rebuilt on every push by CI.

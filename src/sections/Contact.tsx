@@ -15,7 +15,7 @@ export default function Contact() {
           <dt>GitHub</dt>
           <dd>
             <a href={site.github} target="_blank" rel="noreferrer">
-              github.com/Mfree-Ioah67
+              github.com/nguyenphh0511
             </a>
           </dd>
         </div>
