@@ -140,6 +140,12 @@ export const competitions: Competition[] = [
     detail: "Individual · full score, all 20 challenges solved; placed by solve time",
     year: "2026",
   },
+  {
+    name: "RedReaper Qualification",
+    result: "42nd / 369",
+    detail: "Global ranking · 3310 points, 34 flags, team FPT DarkHotel",
+    year: "2026",
+  },
   { name: "FLARE-On 13", result: "Finisher", detail: "All 9 reverse-engineering challenges solved", year: "2026" },
   { name: "UIT Net Challenges", result: "Encouragement Award", detail: "", year: "2026" },
   { name: "Pointer Overflow CTF", result: "34 solved", detail: "Solo", year: "2026" },
