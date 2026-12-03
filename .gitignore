@@ -22,3 +22,7 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# holds the raw values that the writeup build redacts
+scripts/private_rules.py
+__pycache__/

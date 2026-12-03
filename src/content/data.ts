@@ -34,6 +34,12 @@ export const pages: Page[] = [
     title: "Competitions",
     teaser: "1st place at Breach Point CTF II, full score at The Catch, FLARE-On 13 finisher.",
   },
+  {
+    id: "writeups",
+    path: "/blog",
+    title: "Blog",
+    teaser: "How I solved CTF challenges at Breach Point CTF II, The Catch, cruXipher and RedReaper.",
+  },
   { id: "projects", path: "/projects", title: "Projects", teaser: "A black-box web pentest, web security labs, an AWS deployment." },
   {
     id: "certifications",

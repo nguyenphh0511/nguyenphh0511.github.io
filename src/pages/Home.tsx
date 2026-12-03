@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Link } from "react-router";
 import RiseText, { wordCount } from "@/components/RiseText";
-import { highlights, pages, site } from "@/content/data";
+import { pages, site } from "@/content/data";
 import { useArrowNav } from "@/hooks/useArrowNav";
 import { setDirection } from "@/navigation";
 
@@ -44,15 +44,6 @@ export default function Home() {
           <li>
             <a href={`mailto:${site.email}`}>Email</a>
           </li>
-        </ul>
-
-        <ul className="highlights">
-          {highlights.map((h) => (
-            <li key={h.value} data-reveal>
-              <b>{h.value}</b>
-              <span>{h.text}</span>
-            </li>
-          ))}
         </ul>
 
         <nav className="toc" aria-label="Sections">

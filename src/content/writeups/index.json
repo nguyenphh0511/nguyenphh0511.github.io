@@ -1,0 +1,322 @@
+{
+ "events": [
+  {
+   "id": "breachpoint-ctf-ii",
+   "name": "Breach Point CTF Season II",
+   "date": "3–4 Oct 2026",
+   "note": "36-hour national CTF · Malla Reddy University, Hyderabad",
+   "result": "1st place · team FPT DarkHotel"
+  },
+  {
+   "id": "the-catch-2026",
+   "name": "The Catch 2026",
+   "date": "2026",
+   "note": "CESNET · individual",
+   "result": "Full score · 17th of 208"
+  },
+  {
+   "id": "redreaper-2026",
+   "name": "RedReaper Qualification 2026",
+   "date": "27 Nov 2026",
+   "note": "Global qualification",
+   "result": "42nd of 369 · team FPT DarkHotel"
+  },
+  {
+   "id": "cruxipher-2026",
+   "name": "cruXipher 2026",
+   "date": "2026",
+   "note": "",
+   "result": ""
+  }
+ ],
+ "posts": [
+  {
+   "title": "Rabbit Hole II: Singularity",
+   "slug": "rabbit-hole-ii-singularity",
+   "subtitle": "",
+   "category": "Steganography",
+   "points": 900,
+   "excerpt": "A four-stage steganography chain: one DCT coefficient per block hides an encrypted payload, the image's own histogram supplies the key, and a 3D reconstruction of a video supplies the byte order.",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "The Seven Fragments — One Wish",
+   "slug": "the-seven-fragments-one-wish",
+   "subtitle": "BreachPoint CTF | Web & Stateful API Exploitation | 500 points",
+   "category": "Web",
+   "points": 500,
+   "excerpt": "A stateful REST API split into seven realms, each sealed behind a different web bug: information disclosure, IDOR, enumeration, broken access control. Fragments must be collected in order and assembled at the last realm.",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "Locked Archive: Breach & Recovery",
+   "slug": "locked-archive-breach-recovery",
+   "subtitle": "BreachPoint CTF 2 | Misc / Cryptography | 250 points | Author: Blaze",
+   "category": "Cryptography",
+   "points": 250,
+   "excerpt": "A hybrid-encrypted container, RSA-4096-OAEP wrapping an AES-256-GCM key. The hard part is triage: four of the nine evidence files are decoys, and the real chain runs from logs to passkey to keystore to flag.",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "False Colour",
+   "slug": "false-colour",
+   "subtitle": "BREACH CTF | Steganography | Medium | Author: Stella | 200 pts",
+   "category": "Steganography",
+   "points": 200,
+   "excerpt": "A 46 MB PNG hides a second PNG in its pixel LSBs along a prime-stride walk. The obvious payload is a decoy; the real flag sits in another container at a different stride.",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "BLACKSITE",
+   "slug": "blacksite",
+   "subtitle": "Breach Point CTF II / Web / Easy / 150 points / Author: Sypherr",
+   "category": "Web",
+   "points": 150,
+   "excerpt": "An incident has mysteriously disappeared from the BLACKSITE archive. Official records claim that Incident 017 was purged, but references to the incident still appear throughout the system. You've been given access to…",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "The 45th Parallel",
+   "slug": "the-45th-parallel",
+   "subtitle": "BreachPoint CTF 2 · OSINT · 150 points",
+   "category": "OSINT",
+   "points": 150,
+   "excerpt": "The riddle points at Donald Trump’s “His Hemisphere” image on Truth Social. The flag is a reply left by the challenge author’s own account, @atlee1502. The trap is that Trump posted the same image twice — on 20…",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "Invoice Overdue",
+   "slug": "invoice-overdue",
+   "subtitle": "BreachPoint CTF II — five-stage artifact analysis of a maldoc phishing intrusion, from spoofed · email through VBA execution to registry persistence.",
+   "category": "Digital forensics",
+   "points": 100,
+   "excerpt": "Five artifacts from a maldoc phishing case, each hiding one stage flag behind a different encoding: email headers, OLE/VBA internals, an encoded PowerShell command and more.",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "Breach_Crypto",
+   "slug": "breach-crypto",
+   "subtitle": "BreachPoint CTF II • Writeup · Weak key derivation and a public fingerprint oracle reduce an “AES-256” vault to a 13-bit offline · brute force.",
+   "category": "Cryptography",
+   "points": null,
+   "excerpt": "An encrypted archive protects portal credentials using AES-256. However, the encryption key is derived from a predictable 4-digit badge code, and the API leaks a key fingerprint oracle, allowing the secret key to be…",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "DEAD REGISTER",
+   "slug": "dead-register",
+   "subtitle": "Hiding data in a PLC’s unused diagnostic registers — OT/ICS forensics write-up",
+   "category": "OT/ICS forensics",
+   "points": null,
+   "excerpt": "The capture contains a single malicious Modbus transaction hidden among six minutes of routine HMI polling. At 03:17:18 UTC the engineering workstation 10.40.10.100 issued one Write Multiple Registers (function code…",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "Rule of Thumb",
+   "slug": "rule-of-thumb",
+   "subtitle": "BREACH CTF · Category: Miscellaneous · Difficulty: Easy · Author: Stella",
+   "category": "Miscellaneous",
+   "points": null,
+   "excerpt": "A 1-bit PNG holds the last 64 generations of a cellular automaton. Rule 150 is linear over GF(2), so a trillion steps can be reversed with about 40 polynomial multiplications.",
+   "event": "breachpoint-ctf-ii"
+  },
+  {
+   "title": "Chapter 4: Hidden Information",
+   "slug": "chapter-4-hidden-information",
+   "subtitle": "The Catch 2026 · CESNET · They Lie to You! · 4 points · Write-up by nguyenphh · target: theylietoyou.tcc",
+   "category": "They Lie to You!",
+   "points": 4,
+   "excerpt": "Final chapter of the They Lie to You! arc on theylietoyou.tcc. Chapter 3 (Count with Me) reconstructed the suspect's profile — user 17, ermartinez, who wrote half the fake articles — by computing the hidden metadata…",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Quantum Keys Repository",
+   "slug": "quantum-keys-repository",
+   "subtitle": "The Catch 2026 · CESNET · Internal Systems · 4 points · Write-up by nguyenphh · target: quantum-keys-repository.nren.tcc",
+   "category": "Internal Systems",
+   "points": 4,
+   "excerpt": "A PHP “decryptor” extension does no cryptography: it posts the ciphertext to a hard-coded host and evals the reply. Reaching it takes a password attack, cookie tampering and a file inclusion.",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Chapter 2: The Owner",
+   "slug": "chapter-2-the-owner",
+   "subtitle": "The Catch 2026 · CESNET · They Lie to You! · 3 points · Write-up by nguyenphh · target: theylietoyou.tcc",
+   "category": "They Lie to You!",
+   "points": 3,
+   "excerpt": "The same disinformation site from Chapter 1, theylietoyou.tcc, is publishing hoaxes against the NREN. This chapter is about the owner of the operation — the admin account behind the site — and the flag lives behind…",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Chapter 3: Count with Me",
+   "slug": "chapter-3-count-with-me",
+   "subtitle": "The Catch 2026 · CESNET · They Lie to You! · 3 points · Write-up by nguyenphh · target: theylietoyou.tcc",
+   "category": "They Lie to You!",
+   "points": 3,
+   "excerpt": "An unknown perpetrator is discrediting the national research and education network from the domain theylietoyou.tcc, publishing unverified hoaxes and fake news. Law enforcement has been notified and wants as much…",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Secure Terminal Server",
+   "slug": "secure-terminal-server",
+   "subtitle": "The Catch 2026 · CESNET · Internal Systems · 3 points · Write-up by nguyenphh · target: home.nren.tcc",
+   "category": "Internal Systems",
+   "points": 3,
+   "excerpt": "Apache UserDir published whole home directories, dotfiles included, and a TOTP seed had survived in .bash_history.",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Ticket System",
+   "slug": "ticket-system",
+   "subtitle": "The Catch 2026 · CESNET · Internal Systems · 3 points · Write-up by nguyenphh · target: ticket.nren.tcc",
+   "category": "Internal Systems",
+   "points": 3,
+   "excerpt": "Tickets were gated only by an employee e-mail and a number from 1 to 10, and the public knowledgebase leaked both. One ticket held live database credentials.",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Chapter 1: Exploration",
+   "slug": "chapter-1-exploration",
+   "subtitle": "The Catch 2026 · CESNET · They Lie to You! · 2 points · Write-up by nguyenphh · target: theylietoyou.tcc",
+   "category": "They Lie to You!",
+   "points": 2,
+   "excerpt": "No exploit needed: a flag left in a Javadoc comment was rendered by springdoc into the public OpenAPI document.",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Chapter 4: Raggad",
+   "slug": "chapter-4-raggad",
+   "subtitle": "The Catch 2026 · CESNET · SALVOR · 2 points · Write-up by nguyenphh · target: chat.salvor.nren.tcc",
+   "category": "SALVOR",
+   "points": 2,
+   "excerpt": "Raggad is SALVOR challenge #4, on the same chat service. Its haiku — \"Just a bit of junk, would make a difference\" — points at the retrieval-augmented endpoint /chat/datasets, where \"a bit of junk\" has been slipped…",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Document Scan",
+   "slug": "document-scan",
+   "subtitle": "The Catch 2026 · CESNET · Miscellaneous · 2 points · Write-up by nguyenphh · files: document_scan.pcapng + reference_scan.*",
+   "category": "Miscellaneous",
+   "points": 2,
+   "excerpt": "An important document was scanned at NREN headquarters and immediately shredded. The digital copy then disappeared, and nothing is left on the file servers. The only trace is a network capture of the scanner's…",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "It's a Trap",
+   "slug": "it-s-a-trap",
+   "subtitle": "The Catch 2026 · CESNET · Miscellaneous · 2 points · Write-up by nguyenphh · target: 10.100.26.0/24",
+   "category": "Miscellaneous",
+   "points": 2,
+   "excerpt": "The hint adds: “Archived documentation for CIDR 10.100.26.0/24 contains a link to this document. Maybe it can help.”",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Science Hot News",
+   "slug": "science-hot-news",
+   "subtitle": "The Catch 2026 · CESNET · Miscellaneous · 2 points · Write-up by nguyenphh · target: science-hotnews.nren.tcc",
+   "category": "Miscellaneous",
+   "points": 2,
+   "excerpt": "The administrator hand-edited wp-config.php in vim and left the swap file in the web root, full configuration inside.",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Chapter 3: Prompt",
+   "slug": "chapter-3-prompt",
+   "subtitle": "The Catch 2026 · CESNET · SALVOR · 1 point · Write-up by nguyenphh · target: chat.salvor.nren.tcc",
+   "category": "SALVOR",
+   "points": 1,
+   "excerpt": "SALVOR is a four-challenge learning environment reached from intro.salvor.nren.tcc. Its carousel lists each challenge as a haiku. Challenge #3, Prompt, carries the line \"Words like scattered seeds, sown into the…",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "CRMS",
+   "slug": "crms",
+   "subtitle": "The Catch 2026 · CESNET · Research Excellence Institute · 1 point · Write-up by nguyenphh · target: crms.nren.tcc",
+   "category": "Research Excellence Institute",
+   "points": 1,
+   "excerpt": "The “Cat Reverse Mail Service” sends the flag by SMTP to the player's VPN address, so the solve is a minimal SMTP listener.",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "Dr. Dvorak's Document",
+   "slug": "dr-dvorak-s-document",
+   "subtitle": "The Catch 2026 · CESNET · Research Excellence Institute · 1 point · Write-up by nguyenphh · file: dr_dvoraks_document.txt",
+   "category": "Research Excellence Institute",
+   "points": 1,
+   "excerpt": "Dr. Simon Dvorak, a self-proclaimed \"Home Row Evangelist\", visited a shared workstation, typed an important document at great speed without looking at the keyboard, saved it and left. The result is complete nonsense.…",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "VPN Test",
+   "slug": "vpn-test",
+   "subtitle": "The Catch 2026 · CESNET · Research Excellence Institute · 1 point · Write-up by nguyenphh · target: yesterday.nren.tcc / tomorrow.nren.tcc",
+   "category": "Research Excellence Institute",
+   "points": 1,
+   "excerpt": "The task says plainly: nobody can work securely without a VPN. Install and configure OpenVPN, activate the tunnel, visit the two testing pages, and collect the code that proves the connection is IPv4 and IPv6 ready.…",
+   "event": "the-catch-2026"
+  },
+  {
+   "title": "ONLY HUMAN??!",
+   "slug": "only-human",
+   "subtitle": "CTF Writeup | Category: DFIR / Forensics | 100 pts | Difficulty: Medium | Author: Nova0x",
+   "category": "DFIR / Forensics",
+   "points": 100,
+   "excerpt": "The challenge provides a single artifact, transmission.wav, with the hint \"sorry i cant see!\" and the format RxR{...}. The task framing (\"ONLY HUMAN??!\") and the DFIR category point toward analysing the file rather…",
+   "event": "redreaper-2026"
+  },
+  {
+   "title": "Rice Writing",
+   "slug": "rice-writing",
+   "subtitle": "cruXipher 2026 · category osint · 500 points · solved",
+   "category": "OSINT",
+   "points": 500,
+   "excerpt": "The 135.3 MB attachment is a plain 10000×10000 PNG of rice grains on a wooden table — no appended archive, no metadata, no LSB stego. Each grain is one character. Threshold the image, label the connected components,…",
+   "event": "cruxipher-2026"
+  },
+  {
+   "title": "t2f-program",
+   "slug": "t2f-program",
+   "subtitle": "Reverse Engineering · 494 points · Write-up",
+   "category": "Reverse engineering",
+   "points": 494,
+   "excerpt": "The challenge ships a single archive, t2f-masterclass.zip, wrapped in a satirical \"Toddler-to-Founder Accelerator\" story. The flavour text is pure misdirection: there is no binary to reverse and no steganography. The…",
+   "event": "cruxipher-2026"
+  },
+  {
+   "title": "JYU",
+   "slug": "jyu",
+   "subtitle": "cruXipher 2026 · Forensics / packet analysis · 451 pts",
+   "category": "Forensics / packet analysis",
+   "points": 451,
+   "excerpt": "The capture is a plaintext TCP session on the loopback interface carrying an interactive vim session in which someone types the flag into flag.txt. Recovering the client keystrokes and replaying the editor commands…",
+   "event": "cruxipher-2026"
+  },
+  {
+   "title": "Wait For It",
+   "slug": "wait-for-it",
+   "subtitle": "cruXipher 2026 — packet analysis — 432 points · Challenge file: capture.pcap (876 KB, 8816 packets, 66.4 s)",
+   "category": "Forensics / packet analysis",
+   "points": 432,
+   "excerpt": "The capture contains two IRC sessions that flood a channel with repeated chatter. The visible text carries two clearly-labelled fake flags. The real payload is a covert timing channel: the message stream is used as a…",
+   "event": "cruxipher-2026"
+  },
+  {
+   "title": "Paper CPU",
+   "slug": "paper-cpu",
+   "subtitle": "cruXipher 2026 — rev / vm / bytecode — 362 points",
+   "category": "Reverse engineering / VM",
+   "points": 362,
+   "excerpt": "We are given a README describing a fictional 8-bit CPU and five raw-bytecode programs. The machine has three registers (R0, R1, R2) and 256 bytes of RAM. Before the first instruction R0 holds the input byte, R1 = R2…",
+   "event": "cruxipher-2026"
+  },
+  {
+   "title": "PDF Prince",
+   "slug": "pdf-prince",
+   "subtitle": "cruXipher 2026 — forensics / pdf — 147 points",
+   "category": "Forensics / PDF",
+   "points": 147,
+   "excerpt": "A single 9 240-byte file, chall.pdf, described only as “an internal memo from a sanitisation review”. Opening it shows a short, entirely unremarkable memo:",
+   "event": "cruxipher-2026"
+  }
+ ]
+}
