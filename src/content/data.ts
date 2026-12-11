@@ -32,7 +32,7 @@ export const pages: Page[] = [
     id: "competitions",
     path: "/competitions",
     title: "Competitions",
-    teaser: "1st place at Breach Point CTF II, full score at The Catch, FLARE-On 13 finisher.",
+    teaser: "1st place at Breach Point CTF II, gold medal at NSUCRYPTO, full score at The Catch.",
   },
   {
     id: "writeups",
@@ -53,7 +53,7 @@ export const pages: Page[] = [
 export const highlights = [
   { value: "1st", text: "Breach Point CTF Season II, 2026 — team FPT DarkHotel" },
   { value: "27/27", text: "Hack The Box Pro Lab: Dante, completed Oct 2026" },
-  { value: "Top 35", text: "Cybersecurity Student Contest Vietnam 2026, of 334 teams" },
+  { value: "Gold", text: "NSUCRYPTO 2026 (International Olympiad in Cryptography), individual round; bronze in the team round" },
   { value: "9/9", text: "FLARE-On 13 finisher, all challenges solved" },
 ];
 
@@ -135,6 +135,13 @@ export const competitions: Competition[] = [
     top: true,
   },
   {
+    name: "NSUCRYPTO",
+    result: "Gold medal · Bronze medal",
+    detail: "International Olympiad in Cryptography · gold medal in the individual round, bronze medal in the team round",
+    year: "2026",
+    top: true,
+  },
+  {
     name: "Cybersecurity Student Contest Vietnam (CSCV)",
     result: "Top 35 / 334 teams",
     detail: "Team FPT DarkHotel",
@@ -155,12 +162,6 @@ export const competitions: Competition[] = [
   { name: "FLARE-On 13", result: "Finisher", detail: "All 9 reverse-engineering challenges solved", year: "2026" },
   { name: "UIT Net Challenges", result: "Encouragement Award", detail: "", year: "2026" },
   { name: "Pointer Overflow CTF", result: "34 solved", detail: "Solo", year: "2026" },
-  {
-    name: "NSUCRYPTO",
-    result: "Participant",
-    detail: "International Olympiad in Cryptography, individual and team rounds",
-    year: "2026",
-  },
 ];
 
 export interface Project {
