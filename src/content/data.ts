@@ -59,7 +59,7 @@ export const highlights = [
 
 export const about = {
   bio: [
-    "I'm a final-year Information Assurance student at FPT University in Ho Chi Minh City (expected graduation May 2027).",
+    "I'm a final-year Information Assurance student at FPT University in Ho Chi Minh City (expected graduation February 2027).",
     "Most of what I know comes from hands-on work rather than coursework: Hack The Box and TryHackMe labs, a full Pro Lab, CTF competitions and a black-box assessment of a live website. I write a report for every lab I finish.",
   ],
   // Keep this line current; a stale "now" is worse than none.
@@ -68,7 +68,7 @@ export const about = {
     {
       label: "Education",
       value:
-        "BSc Information Assurance, FPT University — GPA 3.2/4.0, expected May 2027. Honorable Student for five semesters (2024–2026).",
+        "BSc Information Assurance, FPT University — GPA 3.2/4.0, expected February 2027. Honorable Student for five semesters (2024–2026).",
     },
     {
       label: "Experience",
