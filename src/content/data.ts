@@ -130,38 +130,54 @@ export const competitions: Competition[] = [
   {
     name: "Breach Point CTF Season II",
     result: "1st place",
-    detail: "36-hour national CTF, team FPT DarkHotel",
+    detail: "Malla Reddy University, Hyderabad, India · 36-hour national CTF, team FPT DarkHotel",
     year: "2026",
     top: true,
   },
   {
     name: "NSUCRYPTO",
     result: "Gold medal · Bronze medal",
-    detail: "International Olympiad in Cryptography · gold medal in the individual round, bronze medal in the team round",
+    detail:
+      "International Olympiad in Cryptography, Novosibirsk State University, Russia (online) · gold medal in the individual round (university students), bronze medal in the team round",
     year: "2026",
     top: true,
   },
   {
     name: "Cybersecurity Student Contest Vietnam (CSCV)",
     result: "Top 35 / 334 teams",
-    detail: "Team FPT DarkHotel",
+    detail: "National Cybersecurity Association, Vietnam · team FPT DarkHotel",
     year: "2026",
   },
   {
-    name: "The Catch (CESNET)",
+    name: "The Catch",
     result: "17th / 208",
-    detail: "Individual · full score, all 20 challenges solved; placed by solve time",
+    detail: "CESNET, Czech Republic (online) · individual, full score, all 20 challenges solved; placed by solve time",
     year: "2026",
   },
   {
     name: "RedReaper Qualification",
     result: "42nd / 369",
-    detail: "Global ranking · 3310 points, 34 flags, team FPT DarkHotel",
+    detail: "RedX & Reaper, Jordan (online) · 3,310 points, 34 flags, team FPT DarkHotel",
     year: "2026",
   },
-  { name: "FLARE-On 13", result: "Finisher", detail: "All 9 reverse-engineering challenges solved", year: "2026" },
-  { name: "UIT Net Challenges", result: "Encouragement Award", detail: "", year: "2026" },
-  { name: "Pointer Overflow CTF", result: "34 solved", detail: "Solo", year: "2026" },
+  {
+    name: "FLARE-On 13",
+    result: "Finisher",
+    detail: "Google FLARE team, USA (online) · all 9 reverse-engineering challenges solved",
+    year: "2026",
+  },
+  {
+    name: "UIT Net Challenge",
+    result: "Encouragement Award",
+    detail: "University of Information Technology, VNU-HCM, Vietnam",
+    year: "2026",
+  },
+  {
+    name: "Pointer Overflow CTF",
+    result: "39 solved",
+    detail: "University of Wisconsin–Stevens Point, USA (online) · solo",
+    year: "2026",
+  },
 ];
 
 export interface Project {
