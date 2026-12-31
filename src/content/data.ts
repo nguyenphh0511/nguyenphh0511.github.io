@@ -8,7 +8,7 @@ export const site = {
   /** Part of the headline shown "redacted" before it is revealed. */
   headlineMark: "offensive security",
   summary:
-    "I learn by doing: Hack The Box and TryHackMe labs, a full Pro Lab, CTF competitions with team FPT DarkHotel, and a black-box assessment of a live website. Open to Red Team and penetration testing roles in Ho Chi Minh City.",
+    "I learn by doing: Hack The Box and TryHackMe labs, a full Pro Lab, CTF competitions with team FPT DarkHotel, and a black-box assessment of a live website.",
   contactNote: "Email is the fastest way to reach me.",
   motto: "Secure code, secure future, happy life.",
   email: "phamhoanghainguyen12a12dt@gmail.com",
@@ -63,12 +63,12 @@ export const about = {
     "Most of what I know comes from hands-on work rather than coursework: Hack The Box and TryHackMe labs, a full Pro Lab, CTF competitions and a black-box assessment of a live website. I write a report for every lab I finish.",
   ],
   // Keep this line current; a stale "now" is worse than none.
-  now: "Co-author of a prompt-injection defense paper for LLM agents, accepted at SCI-2027 (Springer LNNS). Open to Red Team and penetration testing roles.",
+  now: "First author of a prompt-injection defense paper for LLM agents, accepted at SCI-2027 (Springer LNNS), to be presented in April 2027.",
   facts: [
     {
       label: "Education",
       value:
-        "BSc Information Assurance, FPT University — GPA 3.2/4.0, expected February 2027. Honorable Student for five semesters (2024–2026).",
+        "BSc Information Assurance, FPT University — GPA 3.26/4.0, expected February 2027. Honorable Student for five semesters (2024–2026).",
     },
     {
       label: "Experience",
